@@ -28,3 +28,8 @@ repository located here:-
 * https://github.com/m-grant-prg
 
 Please also refer to the README file.
+
+Blog
+----
+Occasionally useful blogs about my projects and development and packaging environments can be found at:
+https://swbitsnpieces.blogspot.com
