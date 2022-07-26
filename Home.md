@@ -19,6 +19,8 @@ This AutoTools project contains the entire MGE System Utilities Library System.
 This AutoTools project is treated as a single entity, (build, install, uninstall, etc), however, by the time this
 system is packaged downstream, it is split into 4 packages; dev, doc (API), int-doc (full internal) and library.
 
+Doxygen documentation for this library can be found at https://m-grant-prg.github.io/libmgesysutils/
+
 The development files generally consist of c header files, pkg-config files and
 man pages.
 
